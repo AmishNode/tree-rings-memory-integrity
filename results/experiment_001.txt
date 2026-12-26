@@ -1,0 +1,45 @@
+Tree Rings | synthetic correction-integrity experiment
+Python 3.13.5 | SQLite 3.46.1
+Database: :memory: only; no research files opened.
+Negative control (permission first): {"provenance": {"author": "synthetic-alpha", "event_id": 1, "recorded_at": 10, "source_ref": "fixture-origin"}, "status": "available", "value": "fictional-copper"}
+Candidate (supersession first):     {"status": "unavailable"}
+test_01_initial_authorized_value (__main__.CorrectionIntegrityTests.test_01_initial_authorized_value) ... ok
+test_02_negative_control_resurrects_old_value (__main__.CorrectionIntegrityTests.test_02_negative_control_resurrects_old_value) ... ok
+test_03_hidden_replacement_not_disclosed (__main__.CorrectionIntegrityTests.test_03_hidden_replacement_not_disclosed) ... ok
+test_04_authorized_owner_sees_current (__main__.CorrectionIntegrityTests.test_04_authorized_owner_sees_current) ... ok
+test_05_grant_replacement_no_provenance (__main__.CorrectionIntegrityTests.test_05_grant_replacement_no_provenance) ... ok
+test_06_chain_hidden_latest_never_falls_back (__main__.CorrectionIntegrityTests.test_06_chain_hidden_latest_never_falls_back) ... ok
+test_07_hidden_intermediate_does_not_hide_visible_head (__main__.CorrectionIntegrityTests.test_07_hidden_intermediate_does_not_hide_visible_head) ... ok
+test_08_timestamp_skew_does_not_override_causality (__main__.CorrectionIntegrityTests.test_08_timestamp_skew_does_not_override_causality) ... ok
+test_09_conflicting_visible_updates_fail_closed (__main__.CorrectionIntegrityTests.test_09_conflicting_visible_updates_fail_closed) ... ok
+test_10_hidden_conflicting_branch_still_blocks (__main__.CorrectionIntegrityTests.test_10_hidden_conflicting_branch_still_blocks) ... ok
+test_11_later_timestamp_does_not_resolve_fork (__main__.CorrectionIntegrityTests.test_11_later_timestamp_does_not_resolve_fork) ... ok
+test_12_explicit_merge_resolves_all_heads (__main__.CorrectionIntegrityTests.test_12_explicit_merge_resolves_all_heads) ... ok
+test_13_revoking_current_acl_does_not_revive_old (__main__.CorrectionIntegrityTests.test_13_revoking_current_acl_does_not_revive_old) ... ok
+test_14_regrant_recovers_only_current (__main__.CorrectionIntegrityTests.test_14_regrant_recovers_only_current) ... ok
+test_15_hidden_semantic_tombstone_blocks_old (__main__.CorrectionIntegrityTests.test_15_hidden_semantic_tombstone_blocks_old) ... ok
+test_16_visible_tombstone_also_withholds (__main__.CorrectionIntegrityTests.test_16_visible_tombstone_also_withholds) ... ok
+test_17_tombstone_can_revoke_all_conflicting_heads (__main__.CorrectionIntegrityTests.test_17_tombstone_can_revoke_all_conflicting_heads) ... ok
+test_18_explicit_owner_reassertion_after_tombstone (__main__.CorrectionIntegrityTests.test_18_explicit_owner_reassertion_after_tombstone) ... ok
+test_19_revoking_provenance_preserves_current_value (__main__.CorrectionIntegrityTests.test_19_revoking_provenance_preserves_current_value) ... ok
+test_20_provenance_only_grant_does_not_expose_hidden_value (__main__.CorrectionIntegrityTests.test_20_provenance_only_grant_does_not_expose_hidden_value) ... ok
+test_21_current_provenance_excludes_hidden_ancestors (__main__.CorrectionIntegrityTests.test_21_current_provenance_excludes_hidden_ancestors) ... ok
+test_22_read_does_not_grant_write (__main__.CorrectionIntegrityTests.test_22_read_does_not_grant_write) ... ok
+test_23_read_does_not_grant_acl_administration (__main__.CorrectionIntegrityTests.test_23_read_does_not_grant_acl_administration) ... ok
+test_24_sharing_directions_are_independent (__main__.CorrectionIntegrityTests.test_24_sharing_directions_are_independent) ... ok
+test_25_cross_key_parent_rejected_atomically (__main__.CorrectionIntegrityTests.test_25_cross_key_parent_rejected_atomically) ... ok
+test_26_missing_parent_rejected_atomically (__main__.CorrectionIntegrityTests.test_26_missing_parent_rejected_atomically) ... ok
+test_27_missing_provenance_rejected_atomically (__main__.CorrectionIntegrityTests.test_27_missing_provenance_rejected_atomically) ... ok
+test_28_history_is_immutable_under_normal_sql (__main__.CorrectionIntegrityTests.test_28_history_is_immutable_under_normal_sql) ... ok
+test_29_cyclic_or_self_supersession_rejected (__main__.CorrectionIntegrityTests.test_29_cyclic_or_self_supersession_rejected) ... ok
+test_30_additional_unlinked_root_rejected (__main__.CorrectionIntegrityTests.test_30_additional_unlinked_root_rejected) ... ok
+test_31_database_is_memory_only_and_consistent (__main__.CorrectionIntegrityTests.test_31_database_is_memory_only_and_consistent) ... ok
+test_32_all_64_acl_combinations_for_chain (__main__.CorrectionIntegrityTests.test_32_all_64_acl_combinations_for_chain) ... ok
+test_33_all_64_acl_combinations_for_conflict (__main__.CorrectionIntegrityTests.test_33_all_64_acl_combinations_for_conflict) ... ok
+test_34_all_64_acl_combinations_for_tombstone (__main__.CorrectionIntegrityTests.test_34_all_64_acl_combinations_for_tombstone) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.058s
+
+OK
+RESULT: 34/34 test cases passed; 0 failures; 0 errors; 0 skipped.

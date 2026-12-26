@@ -1,0 +1,45 @@
+Tree Rings | blind cross-system invalidation (synthetic)
+Python 3.13.5 | SQLite 3.46.1
+Two SQLite :memory: databases; separate OS processes demonstrated.
+Distinct endpoint processes: True
+Before notice: {"status": "available", "value": "fictional-copper"}
+Wire notice: {"audience":"synthetic-beta","handle":"d31ae7660d3e352ffd253eb59b7cda93","issuer":"synthetic-alpha","mac":"4baed40bb2f75938f63e4f0f1b214170f2c01ffa7439987527b11c9781200af7","op":"invalidate/v1"}
+Wire bytes: 194
+After notice: {"status": "unavailable"}
+test_01_baseline_old_is_readable (__main__.BlindInvalidationTests.test_01_baseline_old_is_readable) ... ok
+test_02_delivered_notice_invalidates_without_replacement (__main__.BlindInvalidationTests.test_02_delivered_notice_invalidates_without_replacement) ... ok
+test_03_exact_allowlisted_fields_no_private_content (__main__.BlindInvalidationTests.test_03_exact_allowlisted_fields_no_private_content) ... ok
+test_04_different_corrections_and_reasons_same_wire_and_state (__main__.BlindInvalidationTests.test_04_different_corrections_and_reasons_same_wire_and_state) ... ok
+test_05_semantic_revocation_and_correction_same_wire (__main__.BlindInvalidationTests.test_05_semantic_revocation_and_correction_same_wire) ... ok
+test_06_replay_is_idempotent (__main__.BlindInvalidationTests.test_06_replay_is_idempotent) ... ok
+test_07_notice_precedes_delayed_payload (__main__.BlindInvalidationTests.test_07_notice_precedes_delayed_payload) ... ok
+test_08_reimport_after_invalidation_cannot_resurrect (__main__.BlindInvalidationTests.test_08_reimport_after_invalidation_cannot_resurrect) ... ok
+test_09_read_regrant_cannot_resurrect (__main__.BlindInvalidationTests.test_09_read_regrant_cannot_resurrect) ... ok
+test_10_read_acl_does_not_grant_invalidation_authority (__main__.BlindInvalidationTests.test_10_read_acl_does_not_grant_invalidation_authority) ... ok
+test_11_source_signal_permission_is_separate (__main__.BlindInvalidationTests.test_11_source_signal_permission_is_separate) ... ok
+test_12_invalid_mac_is_rejected_without_state_change (__main__.BlindInvalidationTests.test_12_invalid_mac_is_rejected_without_state_change) ... ok
+test_13_modified_handle_rejected_even_if_known (__main__.BlindInvalidationTests.test_13_modified_handle_rejected_even_if_known) ... ok
+test_14_valid_mac_unknown_handle_rejected (__main__.BlindInvalidationTests.test_14_valid_mac_unknown_handle_rejected) ... ok
+test_15_wrong_audience_rejected_even_with_valid_mac (__main__.BlindInvalidationTests.test_15_wrong_audience_rejected_even_with_valid_mac) ... ok
+test_16_wrong_issuer_rejected (__main__.BlindInvalidationTests.test_16_wrong_issuer_rejected) ... ok
+test_17_wrong_channel_key_rejected (__main__.BlindInvalidationTests.test_17_wrong_channel_key_rejected) ... ok
+test_18_valid_mac_extra_private_field_still_rejected (__main__.BlindInvalidationTests.test_18_valid_mac_extra_private_field_still_rejected) ... ok
+test_19_duplicate_malformed_and_oversize_rejected (__main__.BlindInvalidationTests.test_19_duplicate_malformed_and_oversize_rejected) ... ok
+test_20_other_local_memory_unchanged (__main__.BlindInvalidationTests.test_20_other_local_memory_unchanged) ... ok
+test_21_other_export_unaffected (__main__.BlindInvalidationTests.test_21_other_export_unaffected) ... ok
+test_22_independent_invalidations_commute (__main__.BlindInvalidationTests.test_22_independent_invalidations_commute) ... ok
+test_23_outbox_retry_remains_identical_and_no_update_count (__main__.BlindInvalidationTests.test_23_outbox_retry_remains_identical_and_no_update_count) ... ok
+test_24_audiences_have_distinct_random_handles (__main__.BlindInvalidationTests.test_24_audiences_have_distinct_random_handles) ... ok
+test_25_receiver_tombstone_survives_normal_sql_mutation (__main__.BlindInvalidationTests.test_25_receiver_tombstone_survives_normal_sql_mutation) ... ok
+test_26_fresh_export_is_separate_explicit_action (__main__.BlindInvalidationTests.test_26_fresh_export_is_separate_explicit_action) ... ok
+test_27_two_database_integrity_checks_and_no_disk_database (__main__.BlindInvalidationTests.test_27_two_database_integrity_checks_and_no_disk_database) ... ok
+test_28_process_isolation_and_independent_permissioned_stores (__main__.BlindInvalidationTests.test_28_process_isolation_and_independent_permissioned_stores) ... ok
+test_29_all_eight_independent_permission_combinations (__main__.BlindInvalidationTests.test_29_all_eight_independent_permission_combinations) ... ok
+test_30_source_update_and_outbox_are_atomic (__main__.BlindInvalidationTests.test_30_source_update_and_outbox_are_atomic) ... ok
+test_31_receiver_tombstone_and_payload_removal_are_atomic (__main__.BlindInvalidationTests.test_31_receiver_tombstone_and_payload_removal_are_atomic) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.205s
+
+OK
+RESULT: 31/31 test cases passed; 0 failures; 0 errors; 0 skipped.
